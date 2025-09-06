@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TasteHub Restaurant</title>
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="css/style.css" />
+    <script
+      src="https://kit.fontawesome.com/yourcode.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="/script.js"></script>
+  </head>
+  <body>
+    <!-- Header / Hero Section -->
+    <header id="hero">
+      <nav>
+        <div class="logo">Foodie</div>
+        <!-- Hamburger Icon -->
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn">Book Table</a>
+      </nav>
+      <div class="hero-content">
+        <h1>Delicious Food, Fresh Ingredients</h1>
+        <p>Enjoy the best dining experience in town</p>
+        <a href="#menu" class="btn">Explore Menu</a>
+      </div>
+    </header>
+
+    <!------------------- About Section -------------------->
+    <section id="about">
+      <div class="container">
+        <h2>About Us</h2>
+        <p>
+          Welcome to TasteHub Restaurant. We serve freshly cooked meals made
+          with love and passion. Our chefs use the finest ingredients to give
+          you unforgettable taste.
+        </p>
+        <img
+          src="imgs/chef.webp"
+          alt="Chef cooking"
+          width="500px"
+          height="300px"
+          loading="lazy"
+          id="chefId"
+        />
+      </div>
+    </section>
+
+    <!---------------- Menu Section ---------------->
+    <section id="menu">
+      <div class="container">
+        <h2>Our Menu</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img
+              src="imgs/pizza.webp"
+              alt="Pizza"
+              width="300px"
+              height="200px"
+              loading="lazy"
+            />
+            <h3>Cheese Pizza</h3>
+            <p>$12.99</p>
+          </div>
+          <div class="menu-item">
+            <img
+              src="imgs/burger.webp"
+              alt="Burger"
+              width="300px"
+              height="200px"
+              loading="lazy"
+            />
+            <h3>Beef Burger</h3>
+            <p>$9.99</p>
+          </div>
+          <div class="menu-item">
+            <img
+              src="imgs/pasta.webp"
+              alt="Pasta"
+              width="300px"
+              height="200px"
+              loading="lazy"
+            />
+            <h3>Creamy Pasta</h3>
+            <p>$11.50</p>
+          </div>
+          <div class="menu-item">
+            <img
+              src="imgs/salad.webp"
+              alt="Salad"
+              width="300px"
+              height="200px"
+              loading="lazy"
+            />
+            <h3>Fresh Salad</h3>
+            <p>$8.00</p>
+          </div>
+          <div class="menu-item">
+            <img src="imgs/soup.webp" alt="Soup" width="300px" height="200px" />
+            <h3>Hot Soup</h3>
+            <p>$7.50</p>
+          </div>
+          <div class="menu-item">
+            <img
+              src="imgs/choclatecake.webp"
+              alt="Dessert"
+              width="300px"
+              height="200px"
+              loading="lazy"
+            />
+            <h3>Chocolate Cake</h3>
+            <p>$6.99</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!------------------ Special Offers / Why Choose Us ---------------------->
+    <section id="offers">
+      <div class="container">
+        <h2>Why Choose Us</h2>
+        <div class="offers-grid">
+          <div class="offer">
+            <i class="fas fa-leaf"></i>
+            <h3>Fresh Ingredients</h3>
+            <p>We use only the freshest and healthiest ingredients.</p>
+          </div>
+          <div class="offer">
+            <i class="fas fa-shipping-fast"></i>
+            <h3>Fast Delivery</h3>
+            <p>Enjoy your meal at your home in no time.</p>
+          </div>
+          <div class="offer">
+            <i class="fas fa-utensils"></i>
+            <h3>Expert Chefs</h3>
+            <p>Our chefs are highly skilled and experienced.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-------------------- Testimonials --------------------->
+    <section id="testimonials">
+      <h2>What Our Customers Say</h2>
+      <div class="testimonial-container">
+        <div class="testimonial active">
+          <p>
+            "The food was absolutely delicious and the service was excellent!"
+          </p>
+          <h4>- Sarah K.</h4>
+        </div>
+        <div class="testimonial">
+          <p>"Best restaurant in town! Cozy atmosphere and tasty meals."</p>
+          <h4>- Michael B.</h4>
+        </div>
+        <div class="testimonial">
+          <p>
+            "I loved the quick service and the variety of dishes. Highly
+            recommended!"
+          </p>
+          <h4>- Ayesha A.</h4>
+        </div>
+      </div>
+
+      <!-- Slider buttons -->
+      <div class="testimonial-buttons">
+        <span class="prev">&#10094;</span>
+        <span class="next">&#10095;</span>
+      </div>
+    </section>
+
+    <!-- Contact / Reservation -->
+    <section id="contact">
+      <div class="container">
+        <h2>Book a Table</h2>
+        <form>
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <input type="text" placeholder="Phone Number" required />
+          <textarea placeholder="Message"></textarea>
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>📍 123 Main Street, Your City | 📞 123-456-7890</p>
+      <p>
+        Follow us:
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </p>
+      <p>&copy; 2025 TasteHub Restaurant. All rights reserved.</p>
+    </footer>
+
+    <script></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
